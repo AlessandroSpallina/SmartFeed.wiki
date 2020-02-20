@@ -41,4 +41,5 @@ Ad esempio:
   - Trasporti: orario mezzi, linee, fermate in zona ("ce la faccio a vedere X entro gli orari del mezzo di ritorno?")
   - Meteo: meteo locale in funzione dell'orario
 * Capacità di fornire un percorso consigliato in funzione degli interessi e degli orari
+* Capacità di fornire statistiche di utilizzo
 
