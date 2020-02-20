@@ -26,7 +26,7 @@ Vorremmo che SmartFeed abbia le seguenti caratteristiche:
 * Supporti meccanismi di registrazione in cui è possibile inserire dati del tipo:
   - Nome/Nickname (ID)
   - Dati anagrafici
-  - Interessi (Tag: #monumenti, #cucina-tipica, #musei, #gite, #teatro, #eventi-locali, #trasporti, #meteo)
+  - Interessi (Tag: #monumenti, #cucina-tipica, #musei, #gite, #teatro, #eventi-locali, #trasporti, #meteo, #movida)
   - Selfie
 * Supporti meccanismi in grado di accettare orari di partenza/rientro in città decisi dall'utente (vedi tag #trasporti).
   - Estensione: "fammi vedere cosa posso fare in città in X ore"
@@ -40,6 +40,7 @@ Ad esempio:
   - EventiLocali: luoghi, data, ora, descrizione
   - Trasporti: orario mezzi, linee, fermate in zona ("ce la faccio a vedere X entro gli orari del mezzo di ritorno?")
   - Meteo: meteo locale in funzione dell'orario
+  - Movida: informazioni su vita notturna in zona
 * Capacità di fornire un percorso consigliato in funzione degli interessi e degli orari
 * Capacità di fornire statistiche di utilizzo
 
