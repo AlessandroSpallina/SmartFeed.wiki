@@ -1,0 +1,44 @@
+## Fase Preliminare
+Si vuole progettare un servizio in grado di fornire un feed personalizzato all'utente utilizzando lo stato dell'arte delle tecniche di riconoscimento della persona (autenticazione) e interazione (input/output) in modo da garantire un'esperienza frictionless e innovativa.
+
+Si pensi di deployare sul territorio una serie di nodi dotati di un adeguato modulo di networking (candidato: esp32), capaci di effettuare attività di riconoscimento facciale della persona che hanno davanti, riconoscimento possibile grazie ad apposito modulo fotocamera (candidato: OV2640/OV3660) e un firmware sviluppato su un framework di face detection and recognition platform (candidato: esp who). 
+Assunta la presenza di un device IoT come sopra descritto, provvedendo alla progettazione di un adeguato ecosistema di microservizi, è possibile immaginare uno scenario dove si è in grado di:
+* Riconoscere una persona in un ambiente
+* Accedere ad un catalogo di dati relativi alla persona riconosciuta
+* Ottenere quindi dei feed interattivi personalizzabili
+* Fornire all'utente le informazioni ricevute tramite display/altoparlanti integrati nel nodo
+* Permettere all'utente l'interazione con il proprio feed tramite touch screen/voce/tastierino
+* Open API per l'interazione con l'utente (candidato: arduino/stm32)
+
+## Architettura Proposta in Fase Preliminare
+Di seguito riportiamo il design proposto in fase preliminare per l'architettura del software.
+Per il caso d'uso riportato si sceglie l'architettura semplificata.
+
+### Generica
+![Architettura Generica](https://spee.ch/5/Schermata-da-2020-02-20-13-21-50)
+
+### Semplificata
+![Architettura Semplificata](https://spee.ch/4/Schermata-da-2020-02-20-13-22-03)
+
+## Ideazione SmartFeed
+Immaginiamo di calare la suddetta architettura in una smart city e assumiamo in questa sede un contesto applicativo orientato al turismo.
+Vorremmo che SmartFeed abbia le seguenti caratteristiche:
+* Supporti meccanismi di registrazione in cui è possibile inserire dati del tipo:
+  - Nome/Nickname (ID)
+  - Dati anagrafici
+  - Interessi (Tag: #monumenti, #cucina-tipica, #musei, #gite, #teatro, #eventi-locali, #trasporti, #meteo)
+  - Selfie
+* Supporti meccanismi in grado di accettare orari di partenza/rientro in città decisi dall'utente (vedi tag #trasporti).
+  - Estensione: "fammi vedere cosa posso fare in città in X ore"
+* Sia in grado di fornire un feed personalizzato in funzione della posizione della colonnina basandosi sugli interessi scelti e sulla lingua dell'utente (definita tra i dati anagrafici).
+Ad esempio:
+  - Monumenti: feed su storia dell'opera, descrizione, critiche, curiosità
+  - CucinaTipica: piatti tipici e locali migliori (recensioni) nei pressi della colonnina (feed variabili in funzione dell'orario)
+  - Musei: feed su luoghi e orari di apertura dei musei in zona
+  - Gite: feed su escursioni/gite/percorsi organizzate nei pressi della colonnina, orari, prezzi, recensioni
+  - Teatro: luoghi, prezzi, orari spettacoli in zona
+  - EventiLocali: luoghi, data, ora, descrizione
+  - Trasporti: orario mezzi, linee, fermate in zona ("ce la faccio a vedere X entro gli orari del mezzo di ritorno?")
+  - Meteo: meteo locale in funzione dell'orario
+* Capacità di fornire un percorso consigliato in funzione degli interessi e degli orari
+
