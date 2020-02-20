@@ -43,3 +43,12 @@ Ad esempio:
 * Capacità di fornire un percorso consigliato in funzione degli interessi e degli orari
 * Capacità di fornire statistiche di utilizzo
 
+## Indice dei Casi d'uso
+1. Registrazione Utente [Identity Node]
+2. Mapping volto-identità [InfoColumn]
+3. Mapping identità-interessi [Identity Node]
+4. Mapping interesse-feed [FeedProvider]
+5. Raccolta metriche a fini statistici [FeedProvider]
+6. Scraping RSS [FeedProducer]
+7. Scraping RESTful API [FeedProducer]
+
