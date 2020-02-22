@@ -1,1 +1,1 @@
-Welcome to the SmartFeed wiki!
+Questa è la wiki di SmartFeed, qui puoi trovare documentazione prodotta durante lo sviluppo.
