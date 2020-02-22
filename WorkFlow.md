@@ -1,4 +1,4 @@
-## Fase Preliminare
+## Fase Preliminare - Richiesta approvazione progetto
 Si vuole progettare un servizio in grado di fornire un feed personalizzato all'utente utilizzando lo stato dell'arte delle tecniche di riconoscimento della persona (autenticazione) e interazione (input/output) in modo da garantire un'esperienza frictionless e innovativa.
 
 Si pensi di deployare sul territorio una serie di nodi dotati di un adeguato modulo di networking (candidato: esp32), capaci di effettuare attività di riconoscimento facciale della persona che hanno davanti, riconoscimento possibile grazie ad apposito modulo fotocamera (candidato: OV2640/OV3660) e un firmware sviluppato su un framework di face detection and recognition platform (candidato: esp who). 
@@ -64,7 +64,7 @@ Si sceglie di lavorare ai seguenti task:
 * Caso d'uso #1 (dockerized), no database (dati su dizionario, in memoria centrale)
 * Sviluppo InfoColumn fittizia (dockerized), caso d'uso #2
 
-### Progettazione - Piano di Architettura
+### Progettazione
 In questa fase si sceglie il linguaggio di programmazione delle componenti software scelte nel paragrafo sopra:
 * InfoColumn fittizia - Node.js
 * Identity Node - Golang
