@@ -57,14 +57,12 @@ Ad esempio:
 
 ### Analisi
 Per questa iterazione si sceglie di lavorare con le tecnologie dello stato dell'arte dello sviluppo cloud native (docker).
-Si sceglie di implementare una InfoColumn fittizia (client mqtt) in maniera tale da posticipare l'analisi e progettazione delle componenti di IoT.
+Si sceglie di utilizzare un [client mqtt](http://mqtt-explorer.com/) (InfoColumn fittizia) in maniera tale da posticipare l'analisi e progettazione delle componenti di IoT.
 
 Si sceglie di lavorare ai seguenti task:
 * Dockerize Broker
 * Caso d'uso #1 (dockerized), no database (dati su dizionario, in memoria centrale)
-* Sviluppo InfoColumn fittizia (dockerized), caso d'uso #2
 
 ### Progettazione
 In questa fase si sceglie il linguaggio di programmazione delle componenti software scelte nel paragrafo sopra:
-* InfoColumn fittizia - Node.js
 * Identity Node - Golang
