@@ -1,5 +1,5 @@
 ## Indice dei Casi d'uso
-1. Registrazione Utente [Identity Node]
+1. Registrazione utente + inserimento interessi [Identity Node]
 2. Mapping volto-identità [InfoColumn]
 3. Mapping identità-interessi [Identity Node]
 4. Mapping interesse-feed [FeedProvider]
