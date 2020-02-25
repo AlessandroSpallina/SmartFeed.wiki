@@ -12,6 +12,7 @@ Assunta la presenza di un device IoT come sopra descritto, provvedendo alla prog
 
 ## Architettura Proposta in Fase Preliminare
 Di seguito riportiamo il design proposto in fase preliminare per l'architettura del software.
+
 Per il caso d'uso riportato si sceglie l'architettura semplificata.
 
 ### Generica
