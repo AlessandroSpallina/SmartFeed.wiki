@@ -62,7 +62,7 @@ Si sceglie di utilizzare un [client mqtt](http://mqtt-explorer.com/) (InfoColumn
 
 Si sceglie di lavorare ai seguenti task:
 * Dockerize Broker
-* Caso d'uso #1 (dockerized), no database (dati su dizionario, in memoria centrale), no gestione selfie (foto)
+* Caso d'uso #1 (dockerized), no database (dati su dizionario, in memoria centrale), no gestione selfie (foto), no field validation (in http post) seria
 
 ### Progettazione
 In questa fase si sceglie il linguaggio di programmazione delle componenti software scelte nel paragrafo sopra:
