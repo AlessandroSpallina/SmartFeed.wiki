@@ -46,7 +46,7 @@ Ad esempio:
 * Capacità di fornire statistiche di utilizzo
 
 ## Indice dei Casi d'uso
-1. Registrazione Utente [Identity Node]
+1. Registrazione Utente + inserimento interessi [Identity Node]
 2. Mapping volto-identità [InfoColumn]
 3. Mapping identità-interessi [Identity Node]
 4. Mapping interesse-feed [FeedProvider]
@@ -62,8 +62,14 @@ Si sceglie di utilizzare un [client mqtt](http://mqtt-explorer.com/) (InfoColumn
 
 Si sceglie di lavorare ai seguenti task:
 * Dockerize Broker
-* Caso d'uso #1 (dockerized), no database (dati su dizionario, in memoria centrale), no gestione selfie (foto), no field validation (in http post) seria
+* Dockerize Identity Node
+* Caso d'uso #1-1a, no database (dati su dizionario, in memoria centrale), no gestione selfie (foto), no field validation seria (in http post)
 
 ### Progettazione
-In questa fase si sceglie il linguaggio di programmazione delle componenti software scelte nel paragrafo sopra:
-* Identity Node - Golang
+#### Identity Node
+In questa fase si sceglie il linguaggio di programmazione dell'identity node: Golang.
+Durante la progettazione del suddetto componente si sceglie di: 
+* utilizzare il framework web Gin Gonic
+* strutturare il codebase con il pattern architetturale MVC
+* utilizzare il design patter repository
+
