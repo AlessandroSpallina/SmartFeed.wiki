@@ -69,7 +69,10 @@ Si sceglie di lavorare ai seguenti task:
 #### Identity Node
 In questa fase si sceglie il linguaggio di programmazione dell'identity node: Golang.
 Durante la progettazione del suddetto componente si sceglie di: 
-* utilizzare il framework web Gin Gonic
-* strutturare il codebase con il pattern architetturale MVC
-* utilizzare il design patter repository
+- Non utilizzare un db, si rimanda alle prossime iterazioni per questo
+- Non gestire la ricezione dei selfie, si rimanda alle prossime iterazioni per questo
+- Tralasciare la validazione dei campi dei dati ricevuti alle prossime iterazioni
+* Utilizzare il framework web Gin Gonic
+* Strutturare il codebase con il pattern architetturale MVC
+* Utilizzare il design patter repository
 
