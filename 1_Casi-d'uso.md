@@ -33,6 +33,7 @@ Di seguito i casi d'uso formato esteso, scritti durante le fasi di analisi delle
     * Sesso (opzionale)
     * Numero di telefono (opzionale)
     * Email (opzionale)
+    * Lingua (opzionale)
 3. Il turista inserisce una password
 4. Il turista inserisce un selfie
 5. Il turista invia la richiesta
@@ -70,3 +71,24 @@ c) Il tag #trasporti-extraurbani necessita le seguenti informazioni aggiuntive:
   * Giorno e orario stimato di rientro in città di provenienza
   * Mezzo di Trasporto (e azienda) da utilizzare
 
+## 3) Mapping identità-interessi
+**Portata:** Identity Node
+
+**Livello:** Obiettivo utente
+
+**Attore primario:** InfoColumn (dopo caso d'uso #2)
+
+**Parti interessate e interessi:**
+  * _Utente-Turista_: Vuole ricevere sulla colonnina un feed in funzione dei propri inseressi
+  * __InfoColumn__: Vuole ricevere le informazioni di mostrare in output al turista riconosciuto
+
+**Pre-condizioni:** L'utente deve essere già registrato, deve aver già inserito degli interessi, deve essere riconosciuto da una InfoColumn connessa al sistema
+
+**Garanzia di Successo:** L'InfoColumn è in grado di mostrare all'utente i feed ricevuti
+
+**Scenario principale di successo:**
+1. L'InfoColumn invia all'Indentity node l'username del turista riconosciuto
+2. L'Identity node verifica l'avvenuta registrazione dell'utente e presenza in memoria degli interessi
+3. L'Identity node restituisce gli interessi dell'utente all'InfoColumn
+
+**Frequenza di ripetizione:** Illimitata
