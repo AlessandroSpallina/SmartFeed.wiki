@@ -76,3 +76,10 @@ Durante la progettazione del suddetto componente si sceglie di:
 * Strutturare il codebase con il pattern architetturale MVC
 * Utilizzare il design patter repository
 
+## Iterazione 2
+
+### Analisi
+Si sceglie di sviluppare i seguenti casi d'uso:
+* Caso d'uso #3
+
+### Progettazione
