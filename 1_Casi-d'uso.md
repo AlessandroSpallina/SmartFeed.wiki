@@ -131,6 +131,9 @@ c) Il tag #trasporti-extraurbani necessita le seguenti informazioni aggiuntive:
 **Garanzia di Successo:** Redis riceve dati periodicamente
 
 **Scenario principale di successo:**
-1. 
+1. Lo scraper schedula in base alla configurazione i job (frequenza di aggiornamento, argomenti)
+2. Lo scraper (scheduler) allo scadere dei timer esegue le funzioni impostate dallo scraper (metodi, funzioni)
+3. Lo scraper (api_class) esegue la request HTTP al data source di riferimento ed esegue il parsing della risposta, producendo un dato strutturato
+4. Lo scraper (repository) inserisce su Redis il dato risultato alla chiave (citta|tag) seguendo il formato standard
 
 **Frequenza di ripetizione:** Illimitata
