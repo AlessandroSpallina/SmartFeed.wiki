@@ -81,6 +81,8 @@ Durante la progettazione del suddetto componente si sceglie di:
 ### Analisi
 Si sceglie di sviluppare i seguenti casi d'uso:
 * Caso d'uso #3, no gestione mqtt authentication e broker auth configuration (prossime iterazioni)
+* Caso d'uso #4
+* Caso d'uso #7
 
 
 ### Progettazione
