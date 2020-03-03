@@ -115,3 +115,22 @@ c) Il tag #trasporti-extraurbani necessita le seguenti informazioni aggiuntive:
 4. FeedProvider ritorna il dato strutturato alla colonnina (es. {"status":"success","message":["tag":"weather", "feed":[...]]})
 
 **Frequenza di ripetizione:** Illimitata
+
+## 7) Scraping RESTful API
+**Portata:** FeedProducer
+
+**Livello:** Obiettivo utente
+
+**Attore primario:** FeedProducer
+
+**Parti interessate e interessi:**
+  * _FeedProducer_: Vuole produrre dati da inviare a Redis
+
+**Pre-condizioni:** L'amministratore di sistema deve avere configurato correttamente lo scraper
+
+**Garanzia di Successo:** Redis riceve dati periodicamente
+
+**Scenario principale di successo:**
+1. 
+
+**Frequenza di ripetizione:** Illimitata
