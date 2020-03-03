@@ -80,7 +80,7 @@ c) Il tag #trasporti-extraurbani necessita le seguenti informazioni aggiuntive:
 
 **Parti interessate e interessi:**
   * _Utente-Turista_: Vuole ricevere sulla colonnina un feed in funzione dei propri inseressi
-  * __InfoColumn__: Vuole ricevere le informazioni di mostrare in output al turista riconosciuto
+  * _InfoColumn_: Vuole ricevere le informazioni di mostrare in output al turista riconosciuto
 
 **Pre-condizioni:** L'utente deve essere già registrato, deve aver già inserito degli interessi, deve essere riconosciuto da una InfoColumn connessa al sistema
 
