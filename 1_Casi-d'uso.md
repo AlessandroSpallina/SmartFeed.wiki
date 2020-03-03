@@ -109,7 +109,7 @@ c) Il tag #trasporti-extraurbani necessita le seguenti informazioni aggiuntive:
 **Garanzia di Successo:** L'InfoColumn è in grado di mostrare all'utente i feed ricevuti
 
 **Scenario principale di successo:**
-1. L'InfoColumn invia al FeedProvider un interesse con i dati relativi (es. {"tag":"weather", "args":["city":["catania"]]})
+1. L'InfoColumn invia al FeedProvider un interesse con i dati relativi (es. [{"tag":"weather", "args":["city":["catania"]]}])
 2. Il FeedProvider inoltra a Redis la richiesta di "get" con la giusta chiave  del formato <città+|+tag> (es. get("catania|weather")
 3. Redis ritorna il dato strutturato se presente
 4. FeedProvider ritorna il dato strutturato alla colonnina (es. {"status":"success","message":["tag":"weather", "feed":[...]]})
