@@ -80,15 +80,38 @@ c) Il tag #trasporti-extraurbani necessita le seguenti informazioni aggiuntive:
 
 **Parti interessate e interessi:**
   * _Utente-Turista_: Vuole ricevere sulla colonnina un feed in funzione dei propri inseressi
-  * _InfoColumn_: Vuole ricevere le informazioni di mostrare in output al turista riconosciuto
+  * _InfoColumn_: Vuole conoscere gli interessi dello specifico turista
 
 **Pre-condizioni:** L'utente deve essere già registrato, deve aver già inserito degli interessi, deve essere riconosciuto da una InfoColumn connessa al sistema
 
-**Garanzia di Successo:** L'InfoColumn è in grado di mostrare all'utente i feed ricevuti
+**Garanzia di Successo:** L'InfoColumn è in grado di ricercare sul sistema dei feed in funzione degli interessi del turista
 
 **Scenario principale di successo:**
 1. L'InfoColumn invia all'Indentity node l'username del turista riconosciuto
 2. L'Identity node verifica l'avvenuta registrazione dell'utente e presenza in memoria degli interessi
 3. L'Identity node restituisce gli interessi dell'utente all'InfoColumn
+
+**Frequenza di ripetizione:** Illimitata
+
+## 4) Mapping interesse-feed
+**Portata:** FeedProvider
+
+**Livello:** Obiettivo utente
+
+**Attore primario:** InfoColumn (dopo caso d'uso #3)
+
+**Parti interessate e interessi:**
+  * _Utente-Turista_: Vuole ricevere sulla colonnina un feed in funzione dei propri inseressi
+  * _InfoColumn_: Vuole ricevere le informazioni di mostrare in output al turista riconosciuto
+
+**Pre-condizioni:** L'utente deve essere già registrato, deve aver già inserito degli interessi, deve essere riconosciuto da una InfoColumn connessa al sistema, l'InfoColumn ha già effettuato la routine per conoscere gli interessi dell'utente
+
+**Garanzia di Successo:** L'InfoColumn è in grado di mostrare all'utente i feed ricevuti
+
+**Scenario principale di successo:**
+1. L'InfoColumn invia al FeedProvider un interesse con i dati relativi (es. {"tag":"weather", "args":["city":["catania"]]})
+2. Il FeedProvider inoltra a Redis la richiesta di "get" con la giusta chiave  del formato <città+|+tag> (es. get("catania|weather")
+3. Redis ritorna il dato strutturato se presente
+4. FeedProvider ritorna il dato strutturato alla colonnina (es. {"status":"success","message":["tag":"weather", "feed":[...]]})
 
 **Frequenza di ripetizione:** Illimitata
