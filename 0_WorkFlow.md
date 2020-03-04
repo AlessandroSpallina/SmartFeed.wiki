@@ -84,5 +84,28 @@ Si sceglie di sviluppare i seguenti casi d'uso:
 * Caso d'uso #4
 * Caso d'uso #7
 
-
 ### Progettazione
+#### Indentity Node
+Durante questa fase si assume la corretta configurazione del broker mqtt di autenticazione e autorizzazione dei topic, questo non viene implementato e si rimanda alle iterazioni che guardano verso il deployment.
+Viene implementato il pattern request-reply su mqtt al fine di potere soddisfare le richieste dei client, come da caso d'uso #3.
+
+Riportiamo di seguito un overview di funzionamento della sezione di codice sviluppata in questa iterazione:
+```
+// Il producer mqtt (identity node) riceve richieste su un welcomeTopic fissato,
+//   questo è un topic sul quale gli InfoColumn possono fare Publish, ma al quale non
+//   possono fare Subscribe, possono quindi scrivere sul topic, ma non leggere i
+//   messaggi inviati sul topic; l'unico a poterlo fare è il producer mqtt.
+//   Quanto appena detto è possibile grazie ad una gestione dei permessi finemente configurabile
+//   see: https://docs.vernemq.com/configuration/file-auth and https://docs.vernemq.com/configuration/db-auth
+//
+// Se gli InfoNode possono fare publish su welcomeTopic vuol dire che il broker mqtt
+//   riconosce id e password forniti a connession time e consente/nega la connessione
+//
+// I messaggi inviati dagli InfoColumn sul welcomeTopic hanno il seguente formato
+//   {"username":"nomeUtenteRiconosciuto", "responseTopic":"nomeTopic"}
+//   il producer mqtt può quindi fare una publish sul topic richiesto dall'InfoColumns
+//   il formato della risposta sul responseTopic è del tipo [{"tag":"weather", "args":["city":["catania", ...]]}]
+//   => PATTERN REQUEST-REPLY su mqtt
+//
+// see https://github.com/eclipse/paho.mqtt.golang/blob/master/cmd/simple/main.go
+```
