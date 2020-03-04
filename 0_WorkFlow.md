@@ -87,6 +87,7 @@ Si sceglie di sviluppare i seguenti casi d'uso:
 ### Progettazione
 #### Indentity Node
 Durante questa fase si assume la corretta configurazione del broker mqtt di autenticazione e autorizzazione dei topic, questo non viene implementato e si rimanda alle iterazioni che guardano verso il deployment.
+
 Viene implementato il pattern request-reply su mqtt al fine di potere soddisfare le richieste dei client, come da caso d'uso #3.
 
 Riportiamo di seguito un overview di funzionamento della sezione di codice sviluppata in questa iterazione:
