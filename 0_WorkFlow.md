@@ -122,6 +122,11 @@ Di seguito sono riportate le scelte progettuali dettagliate relative al codice p
 ```
 //modulo principale del Feed Producer è il modulo main.py, che si occupa della schedulazione delle api request
 //in base ai valori di configurazione definiti nell'environment di docker-compose-dev.yml. In particolare, per 
-//
-//
+//lo scraping delle previsioni meteo sono stati scelti i parametri:
+//- PRODUCER_OPENWEATHER_APIKEY: api key fornita dal sito openweathermap.org successivamente alla registrazione
+//- PRODUCER_WEATHER_CITIES: città della quale andremo a ricavare le previsioni meteo (è prevista la
+//sostituzione in futuro con una lista di città per ricavare più previsioni contemporaneamente)
+//- PRODUCER_WEATHER_STATES: stato della/delle città interessate (si prevede un ipotetico deploy solo nazionale)
+//- PRODUCER_WEATHER_TIME: periodo di ripetizione dello scraping, di default è stato scelto il valore
+//3600 secondi (una misurazione ogni ora)
 //
