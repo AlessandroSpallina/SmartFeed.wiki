@@ -111,7 +111,11 @@ Riportiamo di seguito un overview di funzionamento della sezione di codice svilu
 // see https://github.com/eclipse/paho.mqtt.golang/blob/master/cmd/simple/main.go
 ```
 #### Feed Producer
-La progettazione del componente Feed Producer è stata realizzata secondo le specifiche esposte dal caso d'uso #7 (Scraping RESTful API). Si suppone una previa corretta configurazione dei parametri richiesti dallo scraper (modificabili nel file docker-compose-dev.yml). In particolare è stato realizzato il componente atto allo scraping delle informazioni relative al feed Meteo.
+La progettazione del componente Feed Producer è stata realizzata secondo le specifiche esposte dal caso d'uso #7 (Scraping RESTful API).
+
+Si suppone una previa corretta configurazione dei parametri richiesti dallo scraper (modificabili nel file docker-compose-dev.yml).
+
+In particolare è stato realizzato il componente atto allo scraping delle informazioni relative al feed Meteo.
 Si è scelto di reperire le informazioni necessarie dal sito openweathermap.org, che offre un servizio gratuito e funzionale, previa registrazione.
 
 Di seguito sono riportate le scelte progettuali dettagliate relative al codice prodotto:
