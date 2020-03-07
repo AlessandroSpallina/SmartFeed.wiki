@@ -135,4 +135,19 @@ Di seguito sono riportate le scelte progettuali dettagliate relative al codice p
 //
 // È stata definita la funzione get_config_from_env() pe il recupero di questi parametri.
 //
-// Viene 
+// Viene implementato un modulo openweather_api per l'implementazione di scraping e parsing delle informazioni.
+// In questo modulo è definita una classe OpenWeatherAPI, successivamente importata dal main, per la quale sono
+// a sua volta definiti i metodi:
+//  - _url: per la costruzione del url per lo scraping del json
+//  - forecast_hourly: che tramite l'url precedentemente creato esegue una requests.get e ritorna il json 
+//  - parsing: la funzione che si occupa di costruire il dizionario da poi andare a conservare su redis
+// 
+// Degli Api services forniti da openweathermap.org si è scelto di sfruttare dayly forecast, il quale ci 
+// permette di ottenere un json riportante previsioni intervallate da 3 ore, per 5 giorni. Per i nostri scopi,
+// si è deciso di limitare la scelta alle prime 3 misurazioni (previsioni per le prossime 9 ore). 
+// All'interno di parsing si è quindi lavorato su una sublist weather_dict[0:3] e si sono andati a 
+// recuperare i valori di nostro interesse attraverso cicli for.
+// È infine ritornata una lista di dizionari weather_list.
+//
+//
+//
