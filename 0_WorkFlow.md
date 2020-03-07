@@ -119,7 +119,9 @@ In particolare è stato realizzato il componente atto allo scraping delle inform
 Si è scelto di reperire le informazioni necessarie dal sito openweathermap.org, che offre un servizio gratuito e funzionale, previa registrazione.
 
 Di seguito sono riportate le scelte progettuali dettagliate relative al codice prodotto:
-
+```
+//modulo principale del Feed Producer è il modulo main.py, che si occupa della schedulazione delle api request
+//in base ai valori di configurazione definiti nell'environment di docker-compose-dev.yml. In particolare, per 
 //
 //
 //
