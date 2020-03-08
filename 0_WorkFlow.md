@@ -109,9 +109,7 @@ Riportiamo di seguito un overview di funzionamento della sezione di codice svilu
 //   [
 //      {
 //        "tag":"weather", 
-//        "args":[
-//                 {"city":["catania", ...]}
-//               ]
+//        "args": {"city":["catania", ...]}
 //      }
 //    ]
 //   => PATTERN REQUEST-REPLY su mqtt
