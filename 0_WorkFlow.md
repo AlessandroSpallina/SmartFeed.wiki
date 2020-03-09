@@ -125,7 +125,7 @@ In particolare è stato realizzato il componente atto allo scraping delle inform
 Si è scelto di reperire le informazioni necessarie dal sito openweathermap.org, che offre un servizio gratuito e funzionale, previa registrazione.
 
 Il modulo principale del Feed Producer è il modulo main.py, che si occupa della schedulazione delle api request in base ai valori di configurazione definiti nell'environment di docker-compose-dev.yml. In particolare, per lo scraping delle previsioni meteo sono stati scelti i parametri:
- - PRODUCER_OPENWEATHER_APIKEY: api key fornita dal sito openweathermap.org successivamente alla 
+ - PRODUCER_WEATHER_APIKEY: api key fornita dal sito openweathermap.org successivamente alla 
     registrazione
  - PRODUCER_WEATHER_CITIES: città della quale andremo a ricavare le previsioni meteo (è prevista la
     sostituzione in futuro con una lista di città per ricavare più previsioni contemporaneamente)
