@@ -142,6 +142,7 @@ In questo modulo è definita una classe OpenWeatherAPI, successivamente importat
  - forecast_hourly: che tramite l'url precedentemente creato esegue una requests.get e ritorna il json da cui successivamente viene ricostruito il dizionario da andare a conservare su redis
 
 Degli Api services forniti da openweathermap.org si è scelto di sfruttare dayly forecast, il quale ci permette di ottenere un json riportante previsioni meteo a blocchi di 3 ore, per 5 giorni complessivi. Per i nostri scopi, si è deciso di limitare la scelta alle prime 3 misurazioni (previsioni per le prossime 9 ore). 
-Si è quindi lavorato su una sublist weather_dict[0:3] e si sono stati recuperati i valori di nostro interesse attraverso cicli for.
-È infine ritornata una lista di dizionari weather_list.
+A tal proposito è stato implementato un modulo parse_api da cui è importata un funzione extract_values per l'estrazione di dati da json complessi, utilizzabile anche con gli scraper che verranno implementati in futuro. Tale funzione ritorna delle liste di valori, da cui sono stati estratti i primi 3 elementi al fine di costruire una lista di dizionari (weather_list) di cui fare lo store su redis.
+
+Al fine di poter eseguire uno store scalabile, è stata implementata una classe Repository i cui metodi si adattano a qualsiasi città o tag richiesto. In base ai valori di configurazione, verrà costruita dinamicamente la chiave per redis (di tipo: tag|citta).
 
