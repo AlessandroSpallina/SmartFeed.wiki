@@ -16,10 +16,10 @@ Di seguito riportiamo il design proposto in fase preliminare per l'architettura 
 Per il caso d'uso riportato si sceglie l'architettura semplificata.
 
 ### Generica
-![Architettura Generica](https://spee.ch/5/Schermata-da-2020-02-20-13-21-50)
+![Architettura Generica](https://raw.githubusercontent.com/AlessandroSpallina/SmartFeed/master/res/deployment-model/general-architecture.png)
 
 ### Semplificata
-![Architettura Semplificata](https://spee.ch/4/Schermata-da-2020-02-20-13-22-03)
+![Architettura Semplificata](https://raw.githubusercontent.com/AlessandroSpallina/SmartFeed/master/res/deployment-model/simplified-architecture.png)
 
 ## Ideazione SmartFeed
 Immaginiamo di calare la suddetta architettura in una smart city e assumiamo in questa sede un contesto applicativo orientato al turismo.
