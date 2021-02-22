@@ -81,7 +81,6 @@ Durante la progettazione del suddetto componente si sceglie di:
 ### Analisi
 Si sceglie di sviluppare i seguenti casi d'uso:
 * Caso d'uso #3, no gestione mqtt authentication e broker auth configuration (prossime iterazioni)
-* Caso d'uso #4
 * Caso d'uso #7, solo feed Meteo, restanti API nelle prossime iterazioni 
 
 ### Progettazione
@@ -146,3 +145,20 @@ A tal proposito è stato implementato un modulo parse_api da cui è importata un
 
 Al fine di poter eseguire uno store scalabile, è stata implementata una classe Repository i cui metodi si adattano a qualsiasi città o tag richiesto. In base ai valori di configurazione, verrà costruita dinamicamente la chiave per redis (di tipo: tag|citta).
 
+## Iterazione 3
+
+### Analisi + Redesign
+In questa iterazione si sceglie di lavorare al task #4, si andrà quindi a sviluppare il FeedProvider. Nelle precedenti iterazioni si è evidenziato il fatto che i FeedProducer dovrebbero essere indipendenti dalla specifica tecnologia di storage, nel design precedente FeedProvider e FeedProducer interagiscono con Redis. Al fine di risolvere questa problematica, in questa iterazione si sposterà la competenza della gestione dello storage sul FeedProvider. Avremo, quindi, un FeedProvider capace di accettare richieste HTTP dai FeedProducer che hanno prodotto un dato, questo verrà memorizzato dal FeedProvider che potrà, ricevendo messaggi su MQTT da client, soddisfare le richieste.
+
+Si sceglie di lavorare ai seguenti task:
+* MQTT handling
+* REST API handling
+* Dockerize FeedProducer
+* Spostamento competenza storage completamente a carico di FeedProducer
+
+
+### Progettazione
+#### Identity Node
+In questa fase si sceglie il linguaggio di programmazione del FeedProducer: Python.
+Durante la progettazione del suddetto componente si sceglie di: 
+* Utilizzare la libreria FastAPI per la gestione delle richieste HTTP
